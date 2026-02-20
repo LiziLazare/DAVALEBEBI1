@@ -1,0 +1,21 @@
+h1 {
+  color: blue;
+  font-size: 64px;
+  text-align: center;
+}
+body {
+  background-color: blanchedalmond;
+}
+div {
+  position: relative;
+  animation: moveplane 2s infinite linear;
+}
+@keyframes moveplane {
+  to {
+    transform: rotate(360deg);
+  }
+}
+h2 {
+  text-align: center;
+  color: brown;
+}
